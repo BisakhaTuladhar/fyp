@@ -1,0 +1,142 @@
+[
+  {
+    "_userEmail": "guide1@test.com",
+    "bio": "Born and raised in the heart of Kathmandu, I offer authentic Nepali cultural experiences — from temple tours to Newari cooking classes. Let me show you the hidden gems of the Kathmandu Valley!",
+    "expertise": ["cooking", "history", "hiking", "culture"],
+    "languages": [
+      { "language": "Nepali", "proficiency": "native" },
+      { "language": "English", "proficiency": "fluent" },
+      { "language": "Hindi", "proficiency": "conversational" }
+    ],
+    "location": {
+      "city": "Kathmandu",
+      "country": "Nepal",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [85.3240, 27.7172]
+      }
+    },
+    "availability": [
+      { "dayOfWeek": 1, "startTime": "08:00", "endTime": "17:00" },
+      { "dayOfWeek": 2, "startTime": "08:00", "endTime": "17:00" },
+      { "dayOfWeek": 3, "startTime": "08:00", "endTime": "17:00" },
+      { "dayOfWeek": 5, "startTime": "09:00", "endTime": "15:00" },
+      { "dayOfWeek": 6, "startTime": "10:00", "endTime": "14:00" }
+    ],
+    "pricing": {
+      "hourlyRate": 15,
+      "currency": "USD",
+      "minimumHours": 2
+    },
+    "verificationStatus": "verified",
+    "averageRating": 4.7,
+    "totalReviews": 28,
+    "totalBookings": 45,
+    "isActive": true
+  },
+  {
+    "_userEmail": "guide2@test.com",
+    "bio": "Kyoto-based cultural guide specializing in traditional Japanese arts. Join me for tea ceremony experiences, temple walks through Arashiyama, and photography tours capturing the beauty of ancient Japan.",
+    "expertise": ["art", "photography", "history", "culture"],
+    "languages": [
+      { "language": "Japanese", "proficiency": "native" },
+      { "language": "English", "proficiency": "fluent" }
+    ],
+    "location": {
+      "city": "Kyoto",
+      "country": "Japan",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [135.7681, 35.0116]
+      }
+    },
+    "availability": [
+      { "dayOfWeek": 0, "startTime": "09:00", "endTime": "16:00" },
+      { "dayOfWeek": 2, "startTime": "10:00", "endTime": "18:00" },
+      { "dayOfWeek": 4, "startTime": "10:00", "endTime": "18:00" },
+      { "dayOfWeek": 6, "startTime": "09:00", "endTime": "16:00" }
+    ],
+    "pricing": {
+      "hourlyRate": 35,
+      "currency": "USD",
+      "minimumHours": 2
+    },
+    "verificationStatus": "verified",
+    "averageRating": 4.9,
+    "totalReviews": 52,
+    "totalBookings": 78,
+    "isActive": true
+  },
+  {
+    "_userEmail": "guide3@test.com",
+    "bio": "Art historian turned guide in beautiful Florence. I bring Renaissance masterpieces to life with stories you won't find in guidebooks. From the Uffizi to hidden artisan workshops, discover the soul of Tuscany.",
+    "expertise": ["art", "history", "cooking", "music"],
+    "languages": [
+      { "language": "Italian", "proficiency": "native" },
+      { "language": "English", "proficiency": "fluent" },
+      { "language": "French", "proficiency": "conversational" },
+      { "language": "Spanish", "proficiency": "basic" }
+    ],
+    "location": {
+      "city": "Florence",
+      "country": "Italy",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [11.2558, 43.7696]
+      }
+    },
+    "availability": [
+      { "dayOfWeek": 1, "startTime": "09:00", "endTime": "18:00" },
+      { "dayOfWeek": 2, "startTime": "09:00", "endTime": "18:00" },
+      { "dayOfWeek": 3, "startTime": "09:00", "endTime": "18:00" },
+      { "dayOfWeek": 4, "startTime": "09:00", "endTime": "18:00" },
+      { "dayOfWeek": 5, "startTime": "09:00", "endTime": "18:00" }
+    ],
+    "pricing": {
+      "hourlyRate": 50,
+      "currency": "USD",
+      "minimumHours": 2
+    },
+    "verificationStatus": "verified",
+    "averageRating": 4.8,
+    "totalReviews": 41,
+    "totalBookings": 63,
+    "isActive": true
+  },
+  {
+    "_userEmail": "guide4@test.com",
+    "bio": "Indigenous Quechua guide from Cusco offering immersive Andean experiences. Explore Inca ruins, traditional markets, and breathtaking mountain trails while learning about 500 years of living culture.",
+    "expertise": ["hiking", "history", "photography", "nature"],
+    "languages": [
+      { "language": "Spanish", "proficiency": "native" },
+      { "language": "Quechua", "proficiency": "native" },
+      { "language": "English", "proficiency": "conversational" }
+    ],
+    "location": {
+      "city": "Cusco",
+      "country": "Peru",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [-71.9675, -13.5320]
+      }
+    },
+    "availability": [
+      { "dayOfWeek": 0, "startTime": "06:00", "endTime": "16:00" },
+      { "dayOfWeek": 1, "startTime": "06:00", "endTime": "16:00" },
+      { "dayOfWeek": 3, "startTime": "06:00", "endTime": "16:00" },
+      { "dayOfWeek": 4, "startTime": "06:00", "endTime": "16:00" },
+      { "dayOfWeek": 5, "startTime": "06:00", "endTime": "16:00" },
+      { "dayOfWeek": 6, "startTime": "07:00", "endTime": "14:00" }
+    ],
+    "pricing": {
+      "hourlyRate": 20,
+      "currency": "USD",
+      "minimumHours": 3
+    },
+    "verificationStatus": "verified",
+    "averageRating": 4.6,
+    "totalReviews": 34,
+    "totalBookings": 52,
+    "isActive": true
+  }
+]

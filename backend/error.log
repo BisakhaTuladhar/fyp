@@ -1,0 +1,1080 @@
+
+2026-04-09T21:24:08.651Z
+Error: Invalid credentials
+    at login (file:///D:/bibi/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:71:19)
+
+2026-04-09T21:24:15.260Z
+Error: Invalid credentials
+    at login (file:///D:/bibi/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:71:19)
+
+2026-04-09T21:24:23.600Z
+Error: Invalid credentials
+    at login (file:///D:/bibi/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:71:19)
+
+2026-04-09T21:24:31.157Z
+Error: Invalid credentials
+    at login (file:///D:/bibi/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:71:19)
+
+2026-04-15T10:30:13.675Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:30:13.704Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:30:24.140Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:30:24.173Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:30:40.054Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:30:40.082Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:31:44.303Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:31:44.322Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:31:45.756Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:31:45.775Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:31:47.373Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:31:47.401Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:31:52.121Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:31:52.137Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:31:54.897Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:31:54.915Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-15T10:34:14.706Z
+TypeError: req.query.expertise.split is not a function
+    at searchGuides (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/guideController.js:152:46)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-15T10:34:16.542Z
+TypeError: req.query.expertise.split is not a function
+    at searchGuides (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/guideController.js:152:46)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-15T10:39:48.347Z
+ObjectParameterError: Parameter "obj" to Document() must be an object, got "english" (type string)
+    at EmbeddedDocument.Document (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:123:11)
+    at EmbeddedDocument.Subdocument (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\types\subdocument.js:48:12)
+    at EmbeddedDocument.ArraySubdocument [as constructor] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\types\arraySubdocument.js:44:15)
+    at new EmbeddedDocument (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\documentArray.js:150:17)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\array.js:554:13
+    at Array.map (<anonymous>)
+    at SchemaArray._castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\array.js:539:15)
+    at SchemaArray.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\array.js:592:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+
+2026-04-18T17:13:12.124Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:13:16.065Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:13:19.854Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:13:20.656Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:13:20.792Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:13:21.008Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:36:04.350Z
+Error: The user belonging to this token no longer exists.
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:31:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:36:04.410Z
+Error: The user belonging to this token no longer exists.
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:31:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:36:09.459Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:64:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:36:13.143Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:64:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:37:37.815Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:64:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:39:50.663Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:64:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-18T17:40:23.905Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:71:19)
+
+2026-04-18T17:40:33.358Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:71:19)
+
+2026-04-18T17:40:39.918Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:71:19)
+
+2026-04-18T17:43:53.304Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:64:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-19T11:53:15.106Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-19T11:53:55.800Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-19T11:54:03.430Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-19T11:54:19.474Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-19T11:56:00.202Z
+Error: There is no user with that email
+    at forgotPassword (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:121:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T07:40:57.057Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:77:19)
+
+2026-04-20T07:56:15.109Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T07:56:59.352Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:00:47.203Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:01:45.648Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:70:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:02:18.914Z
+Error: There is no user with that email
+    at forgotPassword (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:121:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:04:06.617Z
+CastError: Cast to ObjectId failed for value "REPLACE_WITH_GUIDE_USER_ID" (type string) at path "userId" for model "GuideProfile"
+    at SchemaObjectId.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+    at SchemaType.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1724:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+    at Query._castConditions (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOne (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2697:8)
+    at model.Query.exec (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createBooking (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/bookingController.js:48:26)
+
+2026-04-20T08:04:14.218Z
+CastError: Cast to ObjectId failed for value ":id" (type string) at path "_id" for model "Booking"
+    at SchemaObjectId.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+    at SchemaType.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1724:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+    at Query._castConditions (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOne (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2697:8)
+    at model.Query.exec (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getBooking (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/bookingController.js:162:21)
+
+2026-04-20T08:05:08.873Z
+CastError: Cast to ObjectId failed for value ":id" (type string) at path "_id" for model "Booking"
+    at SchemaObjectId.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+    at SchemaType.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1724:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+    at Query._castConditions (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOne (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2697:8)
+    at model.Query.exec (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async cancelBooking (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/bookingController.js:299:21)
+
+2026-04-20T08:11:22.754Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:11:35.468Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:11:52.150Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:12:06.388Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:12:29.064Z
+Error: Username already taken
+    at register (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:33:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:21:33.880Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+
+2026-04-20T08:49:48.977Z
+Error: Please enter a password with 6 or more characters
+    at validateRequest (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/routes/authRoutes.js:24:17)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express-validator\lib\middlewares\check.js:16:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:50:04.674Z
+Error: Name is required
+    at validateRequest (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/routes/authRoutes.js:24:17)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express-validator\lib\middlewares\check.js:16:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:55:05.498Z
+Error: Guide profile not found
+    at getGuideById (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/guideController.js:105:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:55:05.513Z
+Error: Guide profile not found
+    at getGuideById (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/guideController.js:105:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:59:23.753Z
+Error: Guide profile not found
+    at getGuideById (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/guideController.js:105:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T08:59:23.809Z
+Error: Guide profile not found
+    at getGuideById (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/guideController.js:105:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T09:16:17.555Z
+CastError: Cast to ObjectId failed for value "REPLACE_WITH_GUIDE_USER_ID" (type string) at path "userId" for model "GuideProfile"
+    at SchemaObjectId.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+    at SchemaType.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1724:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+    at Query._castConditions (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOne (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2697:8)
+    at model.Query.exec (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createBooking (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/bookingController.js:48:26)
+
+2026-04-20T09:18:44.427Z
+Error: User role 'guide' is not authorized to access this route
+    at file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/roleAuth.js:11:9
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T09:19:31.076Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:70:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T09:19:38.582Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:70:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T09:25:39.893Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T09:25:44.214Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T09:29:19.175Z
+Error: Guide profile not found
+    at getGuideById (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/guideController.js:114:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T09:31:00.196Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-20T09:58:35.959Z
+Error: User role 'guide' is not authorized to access this route
+    at file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/roleAuth.js:11:9
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T09:58:48.704Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-20T09:59:36.392Z
+SyntaxError: Expected ',' or '}' after property value in JSON at position 44 (line 3 column 3)
+    at JSON.parse (<anonymous>)
+    at parse (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\body-parser\lib\types\json.js:92:19)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:508:28)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+2026-04-20T09:59:49.041Z
+SyntaxError: Expected ',' or '}' after property value in JSON at position 44 (line 3 column 3)
+    at JSON.parse (<anonymous>)
+    at parse (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\body-parser\lib\types\json.js:92:19)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:508:28)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+2026-04-20T10:15:52.593Z
+CastError: Cast to ObjectId failed for value ":id" (type string) at path "_id" for model "GuideProfile"
+    at SchemaObjectId.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+    at SchemaType.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1724:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+    at Query._castConditions (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOne (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2697:8)
+    at model.Query.exec (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async rejectGuide (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/adminController.js:243:19)
+
+2026-04-20T10:16:07.998Z
+CastError: Cast to ObjectId failed for value ":id" (type string) at path "_id" for model "GuideProfile"
+    at SchemaObjectId.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+    at SchemaType.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1724:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+    at Query._castConditions (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOne (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2697:8)
+    at model.Query.exec (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async verifyGuide (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/adminController.js:219:19)
+
+2026-04-20T10:19:26.681Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+
+2026-04-20T10:36:53.807Z
+Error: Not authorized to access this route
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:22:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at router.handle (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:175:3)
+    at router (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:328:13)
+
+2026-04-20T10:45:33.026Z
+CastError: Cast to ObjectId failed for value ":postId" (type string) at path "_id" for model "Post"
+    at SchemaObjectId.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+    at SchemaType.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1724:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+    at Query._castConditions (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOne (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2697:8)
+    at model.Query.exec (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async addComment (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/commentController.js:10:18)
+
+2026-04-20T10:46:03.437Z
+CastError: Cast to ObjectId failed for value "1" (type string) at path "_id" for model "Post"
+    at SchemaObjectId.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+    at SchemaType.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1724:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+    at Query._castConditions (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOne (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2697:8)
+    at model.Query.exec (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async addComment (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/commentController.js:10:18)
+
+2026-04-20T10:46:10.332Z
+CastError: Cast to ObjectId failed for value "2" (type string) at path "_id" for model "Post"
+    at SchemaObjectId.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+    at SchemaType.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1724:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+    at Query._castConditions (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOne (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2697:8)
+    at model.Query.exec (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async addComment (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/commentController.js:10:18)
+
+2026-04-20T10:48:52.414Z
+CastError: Cast to ObjectId failed for value ":id" (type string) at path "_id" for model "Comment"
+    at SchemaObjectId.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+    at SchemaType.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1724:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+    at Query._castConditions (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOne (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2697:8)
+    at model.Query.exec (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async deleteComment (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/commentController.js:91:21)
+
+2026-04-20T10:49:06.848Z
+CastError: Cast to ObjectId failed for value ":id" (type string) at path "_id" for model "Comment"
+    at SchemaObjectId.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1288:12)
+    at SchemaType.castForQuery (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1724:17)
+    at cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\cast.js:390:32)
+    at Query.cast (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:5060:12)
+    at Query._castConditions (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOne (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:2697:8)
+    at model.Query.exec (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async toggleCommentLike (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/commentController.js:124:21)
+
+2026-04-20T10:51:52.093Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:03.101Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:20.991Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:21.206Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:28.311Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:28.442Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:28.609Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:28.885Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:29.119Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:29.278Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:29.490Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:32.993Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:33.981Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:35.157Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:37.325Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:41.804Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:56.688Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:52:58.257Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T10:59:52.335Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T11:03:13.949Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T11:04:00.535Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T11:04:10.386Z
+Error: Location required
+    at shareLiveLocation (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:171:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-20T11:05:09.021Z
+Error: Location coordinates are required for an SOS alert
+    at triggerSosAlert (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:109:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-21T01:57:12.329Z
+Error: Post not found
+    at addComment (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/commentController.js:13:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-21T02:37:45.953Z
+ValidationError: Booking validation failed: meetingPoint.address: Path `meetingPoint.address` is required.
+    at Document.invalidate (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3142:17
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1446:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+
+2026-04-21T02:37:53.428Z
+ValidationError: Booking validation failed: meetingPoint.address: Path `meetingPoint.address` is required.
+    at Document.invalidate (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3142:17
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1446:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+
+2026-04-21T04:36:03.162Z
+ValidationError: User validation failed: username: Please provide a username
+    at Document.invalidate (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3142:17
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1446:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+
+2026-04-21T04:36:17.625Z
+ValidationError: User validation failed: username: Please provide a username
+    at Document.invalidate (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3142:17
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1446:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+
+2026-04-21T04:36:26.037Z
+ValidationError: User validation failed: username: Please provide a username
+    at Document.invalidate (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3142:17
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1446:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+
+2026-04-21T04:38:47.170Z
+ValidationError: User validation failed: username: Please provide a username
+    at Document.invalidate (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3142:17
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1446:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+
+2026-04-21T08:12:38.386Z
+ValidationError: User validation failed: username: Please provide a username
+    at Document.invalidate (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3142:17
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1446:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+
+2026-04-21T08:12:48.335Z
+ValidationError: User validation failed: username: Please provide a username
+    at Document.invalidate (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3142:17
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1446:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+
+2026-04-21T08:20:03.598Z
+ValidationError: User validation failed: username: Please provide a username
+    at Document.invalidate (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3142:17
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1446:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+
+2026-04-21T08:55:45.274Z
+ValidationError: User validation failed: username: Please provide a username
+    at Document.invalidate (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3142:17
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1446:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+
+2026-04-21T08:57:51.899Z
+ValidationError: User validation failed: username: Please provide a username
+    at Document.invalidate (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3381:32)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\document.js:3142:17
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\mongoose\lib\schemaType.js:1446:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+
+2026-04-21T09:42:20.636Z
+Error: Location required
+    at shareLiveLocation (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/safetyController.js:171:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-21T09:48:10.702Z
+Error: Please provide a recipient ID
+    at createOrGetConversation (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/messageController.js:14:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:280:10)
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:34:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-21T09:48:28.122Z
+Error: Message content cannot be empty
+    at sendMessage (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/messageController.js:127:19)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:149:13)
+    at next (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:145:7)
+    at Route.dispatch (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:284:15
+    at param (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:365:14)
+    at param (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:376:14)
+    at router.process_params (C:\Users\urmil\Desktop\FYP_Tres\FYP_Tres\FYP_Tres\treties\backend\node_modules\express\lib\router\index.js:421:3)
+
+2026-04-21T21:42:24.879Z
+Error: There is no user with that email
+    at forgotPassword (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:121:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-21T23:35:44.419Z
+Error: The user belonging to this token no longer exists.
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:31:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-21T23:35:44.789Z
+Error: The user belonging to this token no longer exists.
+    at protect (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/middleware/auth.js:31:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-22T00:35:58.049Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:70:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-22T00:36:18.048Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:70:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-04-22T04:21:50.037Z
+Error: Invalid credentials
+    at login (file:///C:/Users/urmil/Desktop/FYP_Tres/FYP_Tres/FYP_Tres/treties/backend/controllers/authController.js:70:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)

@@ -1,0 +1,62 @@
+[
+  {
+    "_authorEmail": "traveler1@test.com",
+    "_postIndex": 0,
+    "content": "This is incredible! I had no idea about the Kumari tradition. How long does a girl typically serve as Kumari?",
+    "likeCount": 3
+  },
+  {
+    "_authorEmail": "traveler3@test.com",
+    "_postIndex": 0,
+    "content": "I visited Kumari Ghar last year but didn't see her. Your timing was amazing! Any tips on the best time to catch a glimpse?",
+    "likeCount": 5
+  },
+  {
+    "_authorEmail": "traveler2@test.com",
+    "_postIndex": 2,
+    "content": "The Philosopher's Path is magical! I visited during autumn and the red maples were stunning. Spring must be equally beautiful.",
+    "likeCount": 7
+  },
+  {
+    "_authorEmail": "traveler5@test.com",
+    "_postIndex": 3,
+    "content": "Getting lost is truly the best way to discover Florence. I found a similar leather workshop near Santa Croce — was it the same one?",
+    "likeCount": 2
+  },
+  {
+    "_authorEmail": "traveler1@test.com",
+    "_postIndex": 5,
+    "content": "The Inca Trail is on my bucket list! How far in advance do you need to book permits? I heard they sell out months ahead.",
+    "likeCount": 8
+  },
+  {
+    "_authorEmail": "guide4@test.com",
+    "_postIndex": 5,
+    "content": "Great question! Permits sell out 6 months in advance, especially for June-August. I recommend booking at least 4-5 months ahead. Let me know if you need help arranging it!",
+    "likeCount": 12
+  },
+  {
+    "_authorEmail": "traveler4@test.com",
+    "_postIndex": 9,
+    "content": "The tea ceremony was one of the most peaceful experiences of my life. The attention to every detail is almost meditative. Highly recommend doing it at least once!",
+    "likeCount": 6
+  },
+  {
+    "_authorEmail": "traveler3@test.com",
+    "_postIndex": 10,
+    "content": "Nonna Rosa sounds like an absolute treasure! Is this cooking class open to tourists? I'd love to sign up when I visit Florence.",
+    "likeCount": 4
+  },
+  {
+    "_authorEmail": "guide3@test.com",
+    "_postIndex": 10,
+    "content": "Yes! We run this class every Wednesday and Saturday. DM me to book a spot. Nonna Rosa loves meeting people from around the world!",
+    "likeCount": 9
+  },
+  {
+    "_authorEmail": "traveler2@test.com",
+    "_postIndex": 13,
+    "content": "I love the tip about going at 5-6 AM! The gates at sunrise must look absolutely ethereal. Adding this to my early morning plans.",
+    "likeCount": 5
+  }
+]

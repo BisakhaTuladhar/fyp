@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Bisa Khatuladhar",
+    "email": "bisakhatuladhar7@gmail.com",
+    "password": "Admin@123",
+    "role": "admin",
+    "isVerified": true
+  },
+  {
+    "name": "Aarav Sharma",
+    "email": "traveler1@test.com",
+    "password": "Test@123",
+    "role": "traveler",
+    "isVerified": true
+  },
+  {
+    "name": "Maya Johnson",
+    "email": "traveler2@test.com",
+    "password": "Test@123",
+    "role": "traveler",
+    "isVerified": true
+  },
+  {
+    "name": "Luca Rossi",
+    "email": "traveler3@test.com",
+    "password": "Test@123",
+    "role": "traveler",
+    "isVerified": true
+  },
+  {
+    "name": "Sakura Tanaka",
+    "email": "traveler4@test.com",
+    "password": "Test@123",
+    "role": "traveler",
+    "isVerified": false
+  },
+  {
+    "name": "Carlos Mendez",
+    "email": "traveler5@test.com",
+    "password": "Test@123",
+    "role": "traveler",
+    "isVerified": true
+  },
+  {
+    "name": "Raju Thapa",
+    "email": "guide1@test.com",
+    "password": "Test@123",
+    "role": "guide",
+    "isVerified": true
+  },
+  {
+    "name": "Yuki Nakamura",
+    "email": "guide2@test.com",
+    "password": "Test@123",
+    "role": "guide",
+    "isVerified": true
+  },
+  {
+    "name": "Giovanni Bianchi",
+    "email": "guide3@test.com",
+    "password": "Test@123",
+    "role": "guide",
+    "isVerified": true
+  },
+  {
+    "name": "Maria Quispe",
+    "email": "guide4@test.com",
+    "password": "Test@123",
+    "role": "guide",
+    "isVerified": true
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "_organizerEmail": "guide1@test.com",
+    "title": "Newari Cooking Workshop: Traditional Dal Bhat",
+    "description": "Learn to cook authentic Nepali Dal Bhat from scratch! This hands-on cooking workshop takes you through the preparation of Nepal's staple dish — lentil soup (dal), steamed rice (bhat), seasonal vegetable curries (tarkari), pickles (achar), and papad. All ingredients are locally sourced from Asan Market. You'll take home recipe cards and a spice pack. Suitable for beginners. Vegetarian-friendly options available.",
+    "type": "workshop",
+    "location": {
+      "venue": "Raju's Kitchen Studio",
+      "city": "Kathmandu",
+      "country": "Nepal",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [85.3150, 27.7120]
+      },
+      "isVirtual": false
+    },
+    "date": {
+      "start": "2026-04-15T09:00:00.000Z",
+      "end": "2026-04-15T13:00:00.000Z"
+    },
+    "capacity": { "max": 12, "current": 7 },
+    "price": { "amount": 45, "currency": "USD", "isFree": false },
+    "tags": ["cooking", "nepal", "food", "workshop"],
+    "status": "upcoming"
+  },
+  {
+    "_organizerEmail": "guide2@test.com",
+    "title": "Virtual Tea Ceremony Experience",
+    "description": "Join a live virtual tea ceremony (chadō) from a traditional Kyoto tea house. Our certified tea master will guide you through the rituals and philosophy of Japanese tea culture. Participants receive a kit shipped beforehand containing matcha, chasen (bamboo whisk), and wagashi sweets. Limited to 8 participants for an intimate experience. Session conducted in English with Japanese cultural context.",
+    "type": "virtual_meetup",
+    "location": {
+      "venue": "Online - Zoom",
+      "city": "Kyoto",
+      "country": "Japan",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [135.7681, 35.0116]
+      },
+      "isVirtual": true,
+      "virtualLink": "https://zoom.us/j/example123"
+    },
+    "date": {
+      "start": "2026-04-20T10:00:00.000Z",
+      "end": "2026-04-20T11:30:00.000Z"
+    },
+    "capacity": { "max": 8, "current": 5 },
+    "price": { "amount": 30, "currency": "USD", "isFree": false },
+    "tags": ["tea", "japan", "virtual", "culture"],
+    "status": "upcoming"
+  },
+  {
+    "_organizerEmail": "guide3@test.com",
+    "title": "Renaissance Art Walking Tour: Florence's Hidden Masterpieces",
+    "description": "Go beyond the tourist path with this 3-hour walking tour of Florence's hidden artistic treasures. We'll visit lesser-known churches with stunning frescoes, secret gardens of historic palazzi, and a working artisan bottega where leather and gold-leaf techniques from the 15th century are still practiced. Ends with an aperitivo at a local wine bar overlooking the Arno River.",
+    "type": "tour",
+    "location": {
+      "venue": "Meeting at Piazza della Signoria",
+      "city": "Florence",
+      "country": "Italy",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [11.2558, 43.7696]
+      },
+      "isVirtual": false
+    },
+    "date": {
+      "start": "2026-05-01T14:00:00.000Z",
+      "end": "2026-05-01T17:00:00.000Z"
+    },
+    "capacity": { "max": 15, "current": 11 },
+    "price": { "amount": 0, "currency": "USD", "isFree": true },
+    "tags": ["art", "history", "italy", "walking-tour"],
+    "status": "upcoming"
+  },
+  {
+    "_organizerEmail": "guide4@test.com",
+    "title": "Inti Raymi: Festival of the Sun Celebration",
+    "description": "Witness the grand Inti Raymi celebration, the ancient Inca festival honoring the Sun God. This cultural exchange event includes a guided viewing of the main ceremony at Sacsayhuaman fortress, traditional music and dance performances, and a community feast with Andean cuisine. Learn about the significance of solstice celebrations in Inca cosmology. Includes transport from central Cusco.",
+    "type": "festival",
+    "location": {
+      "venue": "Sacsayhuaman Fortress",
+      "city": "Cusco",
+      "country": "Peru",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [-71.9821, -13.5094]
+      },
+      "isVirtual": false
+    },
+    "date": {
+      "start": "2026-06-24T08:00:00.000Z",
+      "end": "2026-06-24T18:00:00.000Z"
+    },
+    "capacity": { "max": 30, "current": 22 },
+    "price": { "amount": 25, "currency": "USD", "isFree": false },
+    "tags": ["festival", "peru", "culture", "inca"],
+    "status": "upcoming"
+  },
+  {
+    "_organizerEmail": "guide1@test.com",
+    "title": "Cross-Cultural Music Jam: East Meets West",
+    "description": "A free cultural exchange event bringing together musicians from around the world. Whether you play sitar, guitar, madal, or simply want to listen and enjoy, this is a space for cross-cultural musical collaboration. The event takes place in the beautiful garden of the Patan Museum. Instruments available for visitors who want to try Nepali traditional instruments like the madal, sarangi, and bansuri.",
+    "type": "cultural_exchange",
+    "location": {
+      "venue": "Patan Museum Garden",
+      "city": "Patan",
+      "country": "Nepal",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [85.3261, 27.6727]
+      },
+      "isVirtual": false
+    },
+    "date": {
+      "start": "2026-04-10T16:00:00.000Z",
+      "end": "2026-04-10T20:00:00.000Z"
+    },
+    "capacity": { "max": 50, "current": 18 },
+    "price": { "amount": 0, "currency": "USD", "isFree": true },
+    "tags": ["music", "culture", "nepal", "free"],
+    "status": "upcoming"
+  }
+]

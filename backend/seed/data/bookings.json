@@ -1,0 +1,149 @@
+[
+  {
+    "_travelerEmail": "traveler1@test.com",
+    "_guideEmail": "guide1@test.com",
+    "date": "2026-03-25T00:00:00.000Z",
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "duration": 4,
+    "totalPrice": 60,
+    "currency": "USD",
+    "status": "confirmed",
+    "paymentStatus": "paid",
+    "meetingPoint": {
+      "address": "Boudhanath Stupa Main Gate, Kathmandu",
+      "coordinates": { "type": "Point", "coordinates": [85.3622, 27.7215] },
+      "notes": "Meet at the main entrance near the ticket counter"
+    },
+    "specialRequests": "I'd like to focus on photography spots"
+  },
+  {
+    "_travelerEmail": "traveler2@test.com",
+    "_guideEmail": "guide3@test.com",
+    "date": "2026-04-02T00:00:00.000Z",
+    "startTime": "10:00",
+    "endTime": "14:00",
+    "duration": 4,
+    "totalPrice": 200,
+    "currency": "USD",
+    "status": "pending",
+    "paymentStatus": "unpaid",
+    "meetingPoint": {
+      "address": "Piazza della Signoria, Florence",
+      "coordinates": { "type": "Point", "coordinates": [11.2558, 43.7696] },
+      "notes": "Near the Neptune Fountain"
+    },
+    "specialRequests": "Interested in Medici family history"
+  },
+  {
+    "_travelerEmail": "traveler3@test.com",
+    "_guideEmail": "guide2@test.com",
+    "date": "2026-03-10T00:00:00.000Z",
+    "startTime": "14:00",
+    "endTime": "17:00",
+    "duration": 3,
+    "totalPrice": 105,
+    "currency": "USD",
+    "status": "completed",
+    "paymentStatus": "paid",
+    "meetingPoint": {
+      "address": "Kinkaku-ji Temple Gate, Kyoto",
+      "coordinates": { "type": "Point", "coordinates": [135.7292, 35.0394] },
+      "notes": "At the main entrance"
+    },
+    "specialRequests": "Would love to see lesser-known temples too"
+  },
+  {
+    "_travelerEmail": "traveler4@test.com",
+    "_guideEmail": "guide4@test.com",
+    "date": "2026-03-28T00:00:00.000Z",
+    "startTime": "06:00",
+    "endTime": "15:00",
+    "duration": 9,
+    "totalPrice": 180,
+    "currency": "USD",
+    "status": "confirmed",
+    "paymentStatus": "paid",
+    "meetingPoint": {
+      "address": "Plaza de Armas, Cusco",
+      "coordinates": { "type": "Point", "coordinates": [-71.9781, -13.5170] },
+      "notes": "In front of the cathedral"
+    },
+    "specialRequests": "I have altitude sickness medication. Please go at a moderate pace."
+  },
+  {
+    "_travelerEmail": "traveler5@test.com",
+    "_guideEmail": "guide1@test.com",
+    "date": "2026-03-05T00:00:00.000Z",
+    "startTime": "08:00",
+    "endTime": "12:00",
+    "duration": 4,
+    "totalPrice": 60,
+    "currency": "USD",
+    "status": "completed",
+    "paymentStatus": "paid",
+    "meetingPoint": {
+      "address": "Thamel Chowk, Kathmandu",
+      "coordinates": { "type": "Point", "coordinates": [85.3103, 27.7150] },
+      "notes": "Near the Thamel gate"
+    }
+  },
+  {
+    "_travelerEmail": "traveler1@test.com",
+    "_guideEmail": "guide2@test.com",
+    "date": "2026-04-10T00:00:00.000Z",
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "duration": 4,
+    "totalPrice": 140,
+    "currency": "USD",
+    "status": "pending",
+    "paymentStatus": "unpaid",
+    "meetingPoint": {
+      "address": "Fushimi Inari Shrine Entrance, Kyoto",
+      "coordinates": { "type": "Point", "coordinates": [135.7727, 34.9671] },
+      "notes": "At the main torii gate"
+    },
+    "specialRequests": "Sunrise photography session preferred"
+  },
+  {
+    "_travelerEmail": "traveler3@test.com",
+    "_guideEmail": "guide4@test.com",
+    "date": "2026-02-20T00:00:00.000Z",
+    "startTime": "07:00",
+    "endTime": "13:00",
+    "duration": 6,
+    "totalPrice": 120,
+    "currency": "USD",
+    "status": "cancelled",
+    "paymentStatus": "refunded",
+    "cancellation": {
+      "reason": "Weather conditions made the trail unsafe",
+      "cancelledAt": "2026-02-18T10:00:00.000Z",
+      "refundAmount": 120
+    },
+    "meetingPoint": {
+      "address": "Km 82, Inca Trail Start Point",
+      "coordinates": { "type": "Point", "coordinates": [-72.1147, -13.4400] },
+      "notes": "At the trailhead checkpoint"
+    }
+  },
+  {
+    "_travelerEmail": "traveler2@test.com",
+    "_guideEmail": "guide1@test.com",
+    "date": "2026-03-18T00:00:00.000Z",
+    "startTime": "10:00",
+    "endTime": "14:00",
+    "duration": 4,
+    "totalPrice": 60,
+    "currency": "USD",
+    "status": "in_progress",
+    "paymentStatus": "paid",
+    "meetingPoint": {
+      "address": "Patan Durbar Square, Lalitpur",
+      "coordinates": { "type": "Point", "coordinates": [85.3256, 27.6727] },
+      "notes": "At the golden gate entrance"
+    },
+    "specialRequests": "Please include a stop at a traditional Newari restaurant"
+  }
+]

@@ -28,7 +28,9 @@ export const AuthProvider = ({ children }) => {
 
       try {
         const res = await api.get('/auth/me');
-        setUser(res.data.data);
+        const userData = res.data.data.user;
+        const profileData = res.data.data.profile;
+        setUser({ ...userData, ...profileData });
       } catch (error) {
         console.error('Failed to load user session', error);
         localStorage.removeItem('token');
@@ -52,9 +54,12 @@ export const AuthProvider = ({ children }) => {
     
     // Fetch profile completely mapped from backend
     const userRes = await api.get('/auth/me');
-    setUser(userRes.data.data);
+    const userData = userRes.data.data.user;
+    const profileData = userRes.data.data.profile;
+    const completeUser = { ...userData, ...profileData };
     
-    return userRes.data.data;
+    setUser(completeUser);
+    return completeUser;
   };
 
   const register = async (userData) => {
@@ -65,9 +70,12 @@ export const AuthProvider = ({ children }) => {
     Cookies.set('token', token, { expires: 30 });
     
     const userRes = await api.get('/auth/me');
-    setUser(userRes.data.data);
+    const fetchedUser = userRes.data.data.user;
+    const profileData = userRes.data.data.profile;
+    const completeUser = { ...fetchedUser, ...profileData };
     
-    return userRes.data.data;
+    setUser(completeUser);
+    return completeUser;
   };
 
   const logout = () => {
@@ -80,6 +88,7 @@ export const AuthProvider = ({ children }) => {
   return (
     <AuthContext.Provider value={{
       user,
+      setUser,
       isAuthenticated: !!user,
       isLoading,
       login,
